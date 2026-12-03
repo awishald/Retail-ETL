@@ -1,0 +1,8 @@
+Retail ETL completed successfully.
+
+Database row counts:
+customers: 12
+products: 10
+stores: 3
+sales: 44
+Rejected sales in this run: 6

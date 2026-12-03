@@ -1,0 +1,4 @@
+store_id,store_name,wilayat,address,manager_name,phone,opening_date,store_type,number_of_employees
+S001,Khasab Market,Khasab,Central Market,Ahmed Ali,90001001,2020-01-15,Supermarket,20.0
+S002,Bukha Market,Bukha,Main Road,Salim Said,90001002,2021-03-15,Supermarket,12.0
+S003,Dibba Express,Dibba,Commercial Area,Mariam Ali,,2022-05-20,Convenience,8.0

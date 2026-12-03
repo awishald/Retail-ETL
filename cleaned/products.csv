@@ -1,0 +1,11 @@
+product_id,product_name,category,brand,supplier,cost_price,selling_price,stock_quantity,expiry_date
+P001,Rice,Grocery,Harvest,Supplier 2,2.0,3.0,99.0,2027-06-30
+P002,Milk,Dairy,Fresh Farm,Supplier 3,0.4,0.65,64.0,2027-06-30
+P003,Bread,Bakery,Daily Bake,Supplier 1,0.2,0.35,,2027-06-30
+P004,Coffee,Beverages,Bean House,Supplier 2,1.5,2.5,45.0,2027-06-30
+P005,Soap,Personal Care,,Supplier 3,0.3,0.6,29.0,
+P006,Water,Beverages,Spring,Supplier 1,0.1,0.2,37.0,2027-06-30
+P007,Dates,Grocery,Oasis,Supplier 2,1.0,1.8,53.0,2027-06-30
+P008,Juice,Beverages,Fresh Farm,Supplier 3,0.3,0.5,23.0,2027-06-30
+P009,Shampoo,Personal Care,Pure,Supplier 1,1.0,1.7,21.0,
+P010,Tea,Grocery,Bean House,Supplier 2,0.8,1.3,58.0,2027-06-30

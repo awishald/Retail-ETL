@@ -1,0 +1,14 @@
+customer_id,customer_name,gender,age,phone,email,wilayat,registration_date,membership_type
+C001,Ahmed,Male,59,90000001,ahmed@example.com,Khasab,2025-01-15,Regular
+C002,Fatima,Female,36,90000002,fatima@example.com,Khasab,2025-02-15,Regular
+C003,Salim,Male,27,90000003,,Dibba,2025-03-15,Regular
+C004,  Aisha  ,Female,62,90000004,aisha@example.com,Dibba,2025-04-15,Silver
+C005,Khalid,Male,24,90000005,khalid@example.com,khasab,2025-05-15,Gold
+C006,Mariam,Female,-5,90000006,mariam@example.com,Khasab,2025-06-15,Regular
+C007,Ali,Male,32,90000007,ali@example.com,Khasab,15/07/2025,Silver
+C008,Noor,Female,57,90000008,noor@example.com,Khasab,2025-08-15,Silver
+C009,Hassan,Male,31,90000009,hassan@example.com,Dibba,2025-09-15,Silver
+C010,Sara,Female,63,90000010,sara@example.com,Dibba,2025-10-15,Gold
+C011,Omar,Male,33,90000011,omar@example.com,Bukha,2025-11-15,Silver
+C012,Huda,Female,36,90000012,huda@example.com,Khasab,2025-12-15,Regular
+C001,Ahmed,Male,59,90000001,ahmed@example.com,Khasab,2025-01-15,Regular
